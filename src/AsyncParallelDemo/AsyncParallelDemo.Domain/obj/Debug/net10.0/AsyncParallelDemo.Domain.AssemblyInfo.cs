@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AsyncParallelDemo.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25c0c95c7407ec160d5b401bc39f816b7e4ddeef")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+be974e798e5e6107f84c8119fbfd14538f8ab375")]
 [assembly: System.Reflection.AssemblyProductAttribute("AsyncParallelDemo.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AsyncParallelDemo.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
