@@ -1,4 +1,6 @@
-﻿public static class Program
+﻿using AsyncParallelDemo.Domain;
+
+public static class Program
 {
     // Main è async perché alcune prove restituiscono Task:
     // await le attende mantenendo leggibile il flusso.
@@ -17,7 +19,7 @@
             switch (choice)
             {
                 case "1":
-                    CarMachineExperiment.RunSynchronously();
+                    CarMachineExperiment.RunSynchronously(); //bloccanrte
                     break;
                 case "2":
                     await CarMachineExperiment.RunAsynchronouslyAsync();
@@ -52,13 +54,6 @@
         Console.WriteLine("ESPERIMENTO PRINCIPALE: macchina ASCII");
         Console.WriteLine("  1. Sincrono: la macchina si muove e il thread resta bloccato");
         Console.WriteLine("  2. Async/await + Task.Run: auto e calcolo CPU si sovrappongono");
-        Console.WriteLine();
-        Console.WriteLine("ALTRI ESPERIMENTI");
-        Console.WriteLine("  3. Somma di quadrati: sequenziale contro Parallel.For");
-        Console.WriteLine("  4. Race condition: incremento non protetto contro Interlocked");
-        Console.WriteLine("  5. Benchmark: conteggio dei numeri primi sequenziale/parallelo");
-        Console.WriteLine("  6. Analisi di un file di log: lettura sincrona contro asincrona");
-        Console.WriteLine();
         Console.WriteLine("  0. Esci");
         Console.WriteLine();
     }
